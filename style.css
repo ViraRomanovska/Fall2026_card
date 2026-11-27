@@ -33,7 +33,7 @@ html, body {
     align-items: center;
     justify-content: space-evenly;
 }
-#user-level, #user-point {
+.user-level, .user-point {
     color: white;
     text-align: center;
     text-transform: uppercase;
@@ -55,7 +55,7 @@ html, body {
     
 }
 
-#user-description{
+.user-description{
     padding: 0 10px;
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -70,4 +70,21 @@ html, body {
 
 .fa-linkedin-square:hover {
     color: red;
+}
+
+.card-red {
+    --background-color: red;
+}
+.card-yellow {
+    --background-color: rgb(244, 248, 12);
+}
+.card-grey {
+    --background-color: rgb(92, 92, 87);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 450px 450px;
+    gap: 20px;
+    justify-content: center;
 }
